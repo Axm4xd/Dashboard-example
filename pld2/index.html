@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="logo">
+        <div class="logo-image">
+          <img
+            src="./images/logo.png"
+            alt=""
+            style="width: 194px; height: 39px"
+          />
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <span
+          ><img
+            src="./images/1sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Dashboard
+      </div>
+      <div class="menu-item">
+        <span
+          ><img
+            src="./images/2sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Product
+      </div>
+      <div class="menu-item active">
+        <span
+          ><img
+            src="./images/3sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Customers
+      </div>
+      <div class="menu-item">
+        <span
+          ><img
+            src="./images/4sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Income
+      </div>
+      <div class="menu-item">
+        <span
+          ><img
+            src="./images/5sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Promote
+      </div>
+      <div class="menu-item">
+        <span
+          ><img
+            src="./images/6sol.png"
+            alt=""
+            style="width: 24px; height: 24px"
+        /></span>
+        Help
+      </div>
+
+      <div class="upgrade-box">
+        <h3>Upgrade to PRO</h3>
+        <p style="font-size: 13px; margin-top: 10px">
+          Get access to all features!
+        </p>
+        <button class="upgrade-btn">Get Pro Now!</button>
+      </div>
+
+      <div class="user-profile">
+        <div class="avatar">
+            <img src="./images/avatar.png" alt="" style="width: 24px; height: 24px">
+        </div>
+        <div>
+          <div style="font-weight: 600">Evano</div>
+          <div style="font-size: 12px; color: #999">Project Manager</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="header">
+        <div class="greeting">Hello Evano 👋</div>
+        <div class="search-bar">
+          <img src="./images/search.png" alt="" />
+          <span>Search</span>
+        </div>
+                
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon green">
+            <img
+              src="./images/2image.png"
+              alt=""
+              style="width: 84px; height: 84px"
+            />
+          </div>
+          <div class="stat-info">
+            <p>Total Customers</p>
+            <h3>5,423</h3>
+            <span class="stat-change">↑ 16% this month</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="members-img">
+            <img
+              src="./images/1image.png"
+              alt=""
+              style="width: 84px; height: 84px"
+            />
+          </div>
+          <div class="stat-info">
+            <p>Members</p>
+            <h3>1,893</h3>
+            <span class="stat-change negative">↓ 1% this month</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon purple">
+            <img
+              src="./images/image.png"
+              alt=""
+              style="width: 84px; height: 84px"
+            />
+          </div>
+          <div class="stat-info">
+            <p>Active Now</p>
+            <h3>189</h3>
+            <div class="avatars">
+              <div class="avatar">
+                <img
+                  src="./images/1icon.png"
+                  alt=""
+                  style="width: 24px; height: 24px"
+                />
+              </div>
+              <div class="avatar">
+                <img
+                  src="./images/2icon.png"
+                  alt=""
+                  style="width: 24px; height: 24px"
+                />
+              </div>
+              <div class="avatar">
+                <img
+                  src="./images/3icon.png"
+                  alt=""
+                  style="width: 24px; height: 24px"
+                />
+              </div>
+              <div class="avatar">
+                <img
+                  src="./images/4icon.png"
+                  alt=""
+                  style="width: 24px; height: 24px"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="customers-section">
+        <div class="section-header">
+          <div>
+            <div class="section-title">All Customers</div>
+            <div class="section-subtitle">Active Members</div>
+          </div>
+          <div class="controls">
+            <input
+              type="text"
+              class="search-box"
+              placeholder=" Search"
+              id="searchInput"
+            />
+            <select class="sort-select" id="sortSelect">
+              <option>Short by: Newest</option>
+              <option>Short by: Name</option>
+              <option>Short by: Company</option>
+            </select>
+          </div>
+        </div>
+
+        <table id="customerTable">
+          <thead>
+            <tr>
+              <th>Customer Name</th>
+              <th>Company</th>
+              <th>Phone Number</th>
+              <th>Email</th>
+              <th>Country</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+
+        <div class="entry-info">Showing data 1 to 8 of 256K entries</div>
+
+        <div class="pagination">
+          <button class="page-btn">‹</button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">4</button>
+          <button class="page-btn">...</button>
+          <button class="page-btn">40</button>
+          <button class="page-btn">›</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const customers = [
+        {
+          name: "Jane Cooper",
+          company: "Microsoft",
+          phone: "(225) 555-0118",
+          email: "jane@microsoft.com",
+          country: "United States",
+          status: "Active",
+        },
+        {
+          name: "Floyd Miles",
+          company: "Yahoo",
+          phone: "(205) 555-0100",
+          email: "floyd@yahoo.com",
+          country: "Kiribati",
+          status: "Inactive",
+        },
+        {
+          name: "Ronald Richards",
+          company: "Adobe",
+          phone: "(302) 555-0107",
+          email: "ronald@adobe.com",
+          country: "Israel",
+          status: "Inactive",
+        },
+        {
+          name: "Marvin McKinney",
+          company: "Tesla",
+          phone: "(252) 555-0126",
+          email: "marvin@tesla.com",
+          country: "Iran",
+          status: "Active",
+        },
+        {
+          name: "Jerome Bell",
+          company: "Google",
+          phone: "(629) 555-0129",
+          email: "jerome@google.com",
+          country: "Réunion",
+          status: "Active",
+        },
+        {
+          name: "Kathryn Murphy",
+          company: "Microsoft",
+          phone: "(406) 555-0120",
+          email: "kathryn@microsoft.com",
+          country: "Curaçao",
+          status: "Active",
+        },
+        {
+          name: "Jacob Jones",
+          company: "Yahoo",
+          phone: "(208) 555-0112",
+          email: "jacob@yahoo.com",
+          country: "Brazil",
+          status: "Active",
+        },
+        {
+          name: "Kristin Watson",
+          company: "Facebook",
+          phone: "(704) 555-0127",
+          email: "kristin@facebook.com",
+          country: "Åland Islands",
+          status: "Inactive",
+        },
+      ];
+
+      function renderTable(data) {
+        const tbody = document.getElementById("tableBody");
+        tbody.innerHTML = data
+          .map(
+            (customer) => `
+                <tr>
+                    <td><strong>${customer.name}</strong></td>
+                    <td>${customer.company}</td>
+                    <td>${customer.phone}</td>
+                    <td>${customer.email}</td>
+                    <td>${customer.country}</td>
+                    <td><span class="status-badge ${customer.status.toLowerCase()}">${
+              customer.status
+            }</span></td>
+                </tr>
+            `
+          )
+          .join("");
+      }
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        const searchTerm = e.target.value.toLowerCase();
+        const filtered = customers.filter(
+          (c) =>
+            c.name.toLowerCase().includes(searchTerm) ||
+            c.company.toLowerCase().includes(searchTerm) ||
+            c.email.toLowerCase().includes(searchTerm)
+        );
+        renderTable(filtered);
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", (e) => {
+        let sorted = [...customers];
+        if (e.target.value.includes("Name")) {
+          sorted.sort((a, b) => a.name.localeCompare(b.name));
+        } else if (e.target.value.includes("Company")) {
+          sorted.sort((a, b) => a.company.localeCompare(b.company));
+        }
+        renderTable(sorted);
+      });
+
+      renderTable(customers);
+    </script>
+  </body>
+</html>
